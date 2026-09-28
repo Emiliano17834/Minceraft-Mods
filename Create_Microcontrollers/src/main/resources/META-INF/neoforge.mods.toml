@@ -10,11 +10,24 @@ authors="Emiliano"
 description='''
 Microcontroladores y logica GPIO para Create.
 '''
+[[dependencies.create_mcu]]
+    modId="create"
+    type="required"
+    versionRange="[6.0.0,)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.create_mcu]]
+    modId="powergrid"
+    type="required"
+    versionRange="[0.1.0,)"
+    ordering="AFTER"
+    side="BOTH"
 
 [[dependencies.create_mcu]]
     modId="neoforge"
     type="required"
-    versionRange="[21.1.65,)"
+    versionRange="[21.1.219,)"
     ordering="NONE"
     side="BOTH"
 

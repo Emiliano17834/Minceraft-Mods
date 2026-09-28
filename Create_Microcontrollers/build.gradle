@@ -9,7 +9,7 @@ group = 'com.emilianosr.createmcu'
 java.toolchain.languageVersion = JavaLanguageVersion.of(21)
 
 neoForge {
-    version = '21.1.65'
+    version = '21.1.219'
 
     runs {
         client {
@@ -27,7 +27,33 @@ neoForge {
 
 repositories {
     mavenCentral()
+
+    maven {
+        name = "NeoForged"
+        url = "https://maven.neoforged.net/releases"
+    }
+
+    maven {
+        name = "Architectury"
+        url = "https://maven.architectury.dev/"
+    }
+
+    maven {
+        name = "CurseMaven"
+        url = "https://www.cursemaven.com"
+        content {
+            includeGroup "curse.maven"
+        }
+    }
 }
 
 dependencies {
+    // 1. Architectury oficial
+    implementation "dev.architectury:architectury-neoforge:13.0.8"
+
+    // 2. Create 6.0.10 para NeoForge 1.21.1 (File ID oficial)
+    implementation "curse.maven:create-328085:7963363"
+
+    // 3. Create: Power Grid
+    implementation "curse.maven:power-grid-1321420:8880715"
 }
