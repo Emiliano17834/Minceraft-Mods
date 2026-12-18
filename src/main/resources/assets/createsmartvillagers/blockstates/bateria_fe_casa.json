@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "facing=north,top=false": { "model": "createsmartvillagers:block/bateria_fe_casa", "y": 0 },
+    "facing=east,top=false":  { "model": "createsmartvillagers:block/bateria_fe_casa", "y": 90 },
+    "facing=south,top=false": { "model": "createsmartvillagers:block/bateria_fe_casa", "y": 180 },
+    "facing=west,top=false":  { "model": "createsmartvillagers:block/bateria_fe_casa", "y": 270 },
+
+    "facing=north,top=true": { "model": "createsmartvillagers:block/bateria_fe_arriba", "y": 0 },
+    "facing=east,top=true":  { "model": "createsmartvillagers:block/bateria_fe_arriba", "y": 90 },
+    "facing=south,top=true": { "model": "createsmartvillagers:block/bateria_fe_arriba", "y": 180 },
+    "facing=west,top=true":  { "model": "createsmartvillagers:block/bateria_fe_arriba", "y": 270 }
+  }
+}

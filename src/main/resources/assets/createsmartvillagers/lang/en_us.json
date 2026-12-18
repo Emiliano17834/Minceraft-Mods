@@ -1,0 +1,13 @@
+{
+  "itemGroup.createsmartvillagers": "Example Mod Tab",
+  "block.createsmartvillagers.example_block": "Example Block",
+  "item.createsmartvillagers.example_item": "Example Item",
+
+  "createsmartvillagers.configuration.title": "Create: Smart Villagers Configs",
+  "createsmartvillagers.configuration.section.createsmartvillagers.common.toml": "Create: Smart Villagers Configs",
+  "createsmartvillagers.configuration.section.createsmartvillagers.common.toml.title": "Create: Smart Villagers Configs",
+  "createsmartvillagers.configuration.items": "Item List",
+  "createsmartvillagers.configuration.logDirtBlock": "Log Dirt Block",
+  "createsmartvillagers.configuration.magicNumberIntroduction": "Magic Number Text",
+  "createsmartvillagers.configuration.magicNumber": "Magic Number"
+}
